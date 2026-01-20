@@ -37,8 +37,7 @@ This project demonstrates a **responsive profile card layout** using **Tailwind 
 
 ## Preview
 
-![Profile Cards Preview](https://i.imgur.com/your-image-link.png)  
-*(Replace with an actual screenshot if needed)*
+![Profile Cards Preview](preview.png)
 
 ## Notes
 
